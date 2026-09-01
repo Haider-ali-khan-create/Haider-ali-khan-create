@@ -78,10 +78,7 @@
 </a>
 &nbsp;
 
-<a href="https://www.linux.org/">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
-</a>
-&nbsp;
+
 
 <a href="https://pandas.pydata.org/">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
